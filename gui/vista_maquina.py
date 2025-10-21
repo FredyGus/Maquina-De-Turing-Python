@@ -107,7 +107,7 @@ class VistaOperarMaquina(ttk.Frame):
             columns=columnas,
             show="headings",
             style="Custom.Treeview",
-            height=4,
+            height=4_,
         )
 
         font_heading = tkFont.Font(font=("Segoe UI", 11, "bold"))
