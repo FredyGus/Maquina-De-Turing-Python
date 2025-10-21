@@ -1,0 +1,10 @@
+Estados (q0, q1, q2, qf)
+Inicial (q0)
+Ha (qf)
+He (q2)
+Alfabeto (0, 1, ^)
+
+MT (q0, 0) = (q1, 1, D)
+MT (q0, 1) = (q0, 1, D)
+MT (q1, 1) = (qf, 1, S)
+MT (q1, 0) = (q2, ^, I)
