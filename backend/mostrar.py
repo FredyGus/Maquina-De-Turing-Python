@@ -1,10 +1,7 @@
 import os 
 
 def mostrar_cinta (path_cinta :str ,ha :int =None ,he :int =None ):
-    """
-    Muestra la cinta actual con el rango [Ha–He] resaltado.
-    Si no se especifican Ha y He, muestra la cinta completa sin resalte.
-    """
+    
 
     if not os .path .exists (path_cinta ):
         print ("No se encontró el archivo de cinta. Genere o cargue una primero.")
